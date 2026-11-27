@@ -30,6 +30,8 @@ Pass TCP operations after `--tcp`: `--show ID`, `--reorder ID ...` (every existi
 
 ## Verification and scope
 
+Supplemental USB-capture and app-package observations, including their limits, are in the [research notes](docs/research-notes.md).
+
 - Real device: BLE battery, hotspot setup and TCP connectivity. Battery, hotspot and list reads also worked with the device account-bound and the official app closed.
 - Real device: PNG upload, playlist commit, and display selection; the uploaded pattern was visually confirmed on the physical screen. Batch upload, selection of every batch item, reorder, single deletion and batch deletion were confirmed through device readback.
 - All six playback intervals and four modes returned success from the device. Automatic timing and persisted settings readback were not independently verified.
